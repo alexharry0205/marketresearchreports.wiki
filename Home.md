@@ -1,3 +1,3 @@
-Welcome to the marketresearchreports wiki!
+Welcome to the JSB Market Research Reports wiki!
 
-MarketResearchReports provides comprehensive, data-driven market insights across global industries, helping businesses make informed decisions with reliable reports, competitive analysis, and expert research. Explore thousands of updated industry studies, emerging trends, [market forecast](https://jsbmarketresearch.com/), and strategic intelligence tailored for executives, analysts, and decision-makers. Stay ahead of market shifts with trusted reports that deliver clarity, accuracy, and actionable opportunities for growth.
+JSB Market Research Reports provides comprehensive, data-driven market insights across global industries, helping businesses make informed decisions with reliable reports, competitive analysis, and expert research. Explore thousands of updated industry studies, emerging trends, [market forecast](https://jsbmarketresearch.com/), and strategic intelligence tailored for executives, analysts, and decision-makers. Stay ahead of market shifts with trusted reports that deliver clarity, accuracy, and actionable opportunities for growth.
