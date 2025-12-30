@@ -13,10 +13,10 @@ Unlike traditional therapies that often manage symptoms, regenerative approaches
 
 ### Key Technologies Driving the Field
 
-**1. Stem Cell Therapy:** Harnessing the body’s own repair mechanisms
-**2. Tissue Engineering:** Creating lab-grown tissues and organs
-**3. Gene Editing and Gene Therapy:** Correcting genetic defects at the molecular level
-**4. Platelet-Rich Plasma (PRP):** Accelerating healing using growth factors
+1. ** Stem Cell Therapy:** Harnessing the body’s own repair mechanisms
+1. ** Tissue Engineering:** Creating lab-grown tissues and organs
+1. ** Gene Editing and Gene Therapy:** Correcting genetic defects at the molecular level
+1. ** Platelet-Rich Plasma (PRP):** Accelerating healing using growth factors
 
 These technologies form the backbone of advanced medical therapies that are gaining traction across Indian hospitals and research centers.
 
